@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comitê da Inteligência (CI) — Resumo Executivo & Arquitetura do Projeto</title>
+  <meta name="description" content="Síntese completa da proposta do Comitê da Inteligência (CI): rede nacional independente, apolítica e multidisciplinar de centros de excelência do nível municipal ao federal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navegação Fixa -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-mark">CI</span>
+        <span class="brand-text">Comitê da Inteligência</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+        <a href="#problema">Contexto</a>
+        <a href="#conceito">Conceito</a>
+        <a href="#estrutura">Estrutura</a>
+        <a href="#funcionamento">Funcionamento</a>
+        <a href="#financas">Finanças</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#decisoes">Em Aberto</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="dot"></span>
+            Estatuto-Base, Arquitetura &amp; Plano Piloto
+          </div>
+          <h1>Comitê da <em>Inteligência</em></h1>
+          <p class="hero-lead">
+            Uma rede nacional privada, apolítica e multidisciplinar que une ciências, humanidades, cultura e esportes em polos de excelência do nível municipal ao federal — aberta a todas as idades pelo mérito, afinidade e disciplina.
+          </p>
+          <div class="hero-actions">
+            <a href="#conceito" class="btn btn-primary">Explorar a Arquitetura</a>
+            <a href="#roadmap" class="btn btn-ghost">Ver Plano do Piloto</a>
+          </div>
+        </div>
+
+        <aside class="hero-metrics reveal">
+          <div class="metric-card">
+            <span class="metric-label">Meta Nacional (12 anos)</span>
+            <strong class="metric-value">500 polos</strong>
+            <span class="metric-sub">27 capitais + 473 cidades (&gt;65 mil hab.), cobrindo &gt;85% do país em até 1h.</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Capacidade Simultânea</span>
+            <strong class="metric-value">45k – 70k</strong>
+            <span class="metric-sub">Cerca de 1 em cada 1.700 elegíveis (0,06% do público com Fund. II+).</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Certificação CI</span>
+            <strong class="metric-value">3 anos mín.</strong>
+            <span class="metric-sub">Sem garantia de emissão; validada por banca final em 3 níveis.</span>
+          </div>
+          <div class="metric-card accent">
+            <span class="metric-label">Piloto (Ano 1 — Capital)</span>
+            <strong class="metric-value">R$ 600 mil</strong>
+            <span class="metric-sub">30 a 50 membros ativos • operação enxuta de R$ 50 mil/mês.</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 1. Problema e Contexto -->
+    <section class="section" id="problema">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">01 • O Problema e o Contexto</span>
+          <h2>Por que o modelo atual desperdiça talentos</h2>
+          <p>
+            A proposta nasce da frustração com a organização estatal atual: decisões movidas por interesses eleitorais de curto prazo, burocracia fragmentada e ausência de espaços contínuos que cultivem excelência intelectual e física ao longo de toda a vida.
+          </p>
+        </div>
+
+        <div class="cards-grid cols-3">
+          <article class="card reveal">
+            <div class="card-icon">01</div>
+            <h3>Silos Burocráticos &amp; Curto-Prazismo</h3>
+            <p>
+              O ciclo eleitoral de 4 anos privilegia obras imediatas em vez de projetos que levam 15 a 20 anos para maturar. Ministérios disputam verbas separados (Educação, Esporte, Cultura, Ciência) e governantes evitam redes autônomas que não podem nomear nem controlar.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">02</div>
+            <h3>Inflação de Diplomas</h3>
+            <p>
+              O ensino tradicional padroniza mão de obra e já não sinaliza ao mercado quem possui disciplina real, pensamento crítico e capacidade autodidata. Além disso, políticas públicas assumem que a formação termina aos 25 anos.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">03</div>
+            <h3>Travas do Modelo Ideal no Brasil</h3>
+            <p>
+              Implantar o CI em todos os 5.570 municípios esbarra na falta de capital humano (3.700+ cidades têm menos de 20 mil hab.), na proibição constitucional à prisão perpétua e impostos carimbados, e no ataque político sob o rótulo de "elitismo".
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Conceito e Solução -->
+    <section class="section section-alt" id="conceito">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">02 • O Conceito e a Solução</span>
+          <h2>Unificação multidisciplinar sob governança blindada</h2>
+          <p>
+            Adaptado às leis brasileiras vigentes, o CI nasce como Associação Privada sem fins lucrativos e evolui para Organização Social (OS) — no mesmo molde jurídico do IMPA e da Rede Sarah — mantendo independência total de partidos e governos.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card reveal">
+            <span class="pillar-num">Eixo I</span>
+            <h3>Ciências da Natureza &amp; Exatas</h3>
+            <p>Matemática, Física, Química, Biologia e Tecnologia com acervo técnico, periódicos científicos e projetos orientados.</p>
+          </div>
+          <div class="pillar-card reveal">
+            <span class="pillar-num">Eixo II</span>
+            <h3>Humanas, Filosofia &amp; Teologia</h3>
+            <p>Debates democráticos estruturados, pensamento crítico, repertório filosófico e estudo aprofundado de teologia e ciências humanas.</p>
+          </div>
+          <div class="pillar-card reveal">
+            <span class="pillar-num">Eixo III</span>
+            <h3>Cultura, Artes &amp; Literatura</h3>
+            <p>Formação humanística ampla, leitura de obras clássicas e intercâmbio cultural para evitar especialistas cegos ao resto da realidade.</p>
+          </div>
+          <div class="pillar-card reveal">
+            <span class="pillar-num">Eixo IV</span>
+            <h3>Esportes &amp; Disciplina Física</h3>
+            <p>Treinamento regular via convênios com clubes, SESC e ginásios locais, unindo autocontrole físico e rigor intelectual.</p>
+          </div>
+        </div>
+
+        <!-- Comparativo Internacional -->
+        <div class="comparison-block reveal">
+          <div class="comparison-header">
+            <h3>O que o CI unifica frente a 4 referências globais</h3>
+            <p>Nenhum país reúne todas as peças juntas: o CI integra os pontos fortes de cada modelo sob uma única governança independente.</p>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Instituição / País</th>
+                  <th>O que tem em comum com o CI</th>
+                  <th>O que falta em relação ao CI</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Centro Sirius (Rússia)</strong></td>
+                  <td>Une Ciências, Artes e Esportes com polo federal (Sochi) e polos regionais.</td>
+                  <td>Restrito a jovens de 10 a 17 anos e fortemente ligado ao Estado.</td>
+                </tr>
+                <tr>
+                  <td><strong>Studienstiftung (Alemanha)</strong></td>
+                  <td>Independente, apolítica, seleção por entrevista/banca e selo de alto prestígio no mercado.</td>
+                  <td>Restrita a universitários/pós; sem sedes físicas em centenas de cidades nem ala esportiva.</td>
+                </tr>
+                <tr>
+                  <td><strong>Collège de France (França)</strong></td>
+                  <td>Aberto a todas as idades, sem exigência de diploma prévio, debates em ciências e filosofia.</td>
+                  <td>Sede única em Paris; não exige pontualidade/permanência nem emite certificação.</td>
+                </tr>
+                <tr>
+                  <td><strong>Rede PIC / OBMEP (IMPA)</strong></td>
+                  <td>Operado como OS blindada no Brasil; usa medalhistas em centenas de polos no interior.</td>
+                  <td>Focado exclusivamente em Matemática e limitado ao ensino básico.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Estrutura, Pirâmide e Papéis -->
+    <section class="section" id="estrutura">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">03 • Estrutura e Papéis</span>
+          <h2>Pirâmide de mérito, cargos internos e governança</h2>
+          <p>
+            As esferas Municipal, Estadual e Federal não pertencem a prefeitos, governadores ou presidente: representam exclusivamente graus crescentes de excelência dentro da rede.
+          </p>
+        </div>
+
+        <div class="split-layout">
+          <!-- Pirâmide de Mérito -->
+          <div class="panel reveal">
+            <h3>Pirâmide Federativa de Mérito</h3>
+            <div class="tier-stack">
+              <div class="tier tier-federal">
+                <div class="tier-badge">Federal • 1 Polo Nacional</div>
+                <h4>Fronteira do Conhecimento</h4>
+                <p>Reúne a elite intelectual, científica, cultural e esportiva do país em formato híbrido, definindo os padrões da rede e grandes debates nacionais.</p>
+              </div>
+              <div class="tier tier-estadual">
+                <div class="tier-badge">Estadual • 27 Unidades (1/UF)</div>
+                <h4>Intercâmbio &amp; Formação</h4>
+                <p>Destaques promovidos dos polos municipais; operam em formato híbrido (rotina local + imersões estaduais custeadas pelo fundo).</p>
+              </div>
+              <div class="tier tier-municipal">
+                <div class="tier-badge">Municipal • 500 Cidades-Polo</div>
+                <h4>Base Presencial Diária</h4>
+                <p>Acervo, estudos orientados, treinos esportivos e debates locais em capitais e cidades médias (&gt;65 mil hab.), evitando desertos intelectuais.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cargos e Governança -->
+          <div class="panel reveal">
+            <h3>Hierarquia Inicial &amp; Mobilidade</h3>
+            <p class="panel-note">A escolaridade define apenas o ponto de partida (ou acúmulo de critérios de mérito); o avanço interno ocorre por mérito, sem teto de diploma.</p>
+            <div class="roles-list">
+              <div class="role-item">
+                <span class="role-level">Nível 1 • Base</span>
+                <div>
+                  <strong>Ensino Fundamental II (piso obrigatório)</strong>
+                  <p>Acesso pleno ao acervo, aulas, treinos e debates; foco em repertório e método.</p>
+                </div>
+              </div>
+              <div class="role-item">
+                <span class="role-level">Nível 2 • Intermediário</span>
+                <div>
+                  <strong>Ensino Médio</strong>
+                  <p>Pode propor temas de debate, integrar projetos multidisciplinares e apoiar a organização.</p>
+                </div>
+              </div>
+              <div class="role-item">
+                <span class="role-level">Nível 3 • Sênior</span>
+                <div>
+                  <strong>Ensino Superior</strong>
+                  <p>Coordena grupos de estudo, atua como monitor da base e integra bancas de entrevista.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="governance-box">
+              <h4>Corpo Diretivo por Unidade</h4>
+              <ul>
+                <li><strong>Conselho Curador Independente:</strong> Cientistas, educadores, atletas e ex-membros com mandatos descasados das eleições (+ assento minoritário de observação para MP/TCU).</li>
+                <li><strong>Equipe Operacional Padrão:</strong> 1 Gestor Executivo + 4 Orientadores-Chefes (Exatas, Humanas/Teologia, Cultura e Esportes) + 2 Apoios + Mentores Convidados horistas.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Funcionamento, Ingresso e Certificação -->
+    <section class="section section-alt" id="funcionamento">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">04 • Funcionamento e Fluxo</span>
+          <h2>Do ingresso sem teste de QI à certificação de 3 anos</h2>
+          <p>
+            O CI combina portas de entrada inclusivas ao mérito assimétrico (regra do "OU") com travas rigorosas de permanência e produção real.
+          </p>
+        </div>
+
+        <!-- Fluxo de Admissão -->
+        <div class="flow-grid">
+          <div class="flow-step reveal">
+            <span class="step-num">01</span>
+            <h4>Elegibilidade Base</h4>
+            <p>Idade ativa/estudantil (do fim do Fundamental à maturidade) e mínimo Ensino Fundamental II completo (analfabetismo vedado).</p>
+          </div>
+          <div class="flow-step reveal">
+            <span class="step-num">02</span>
+            <h4>Regra do "OU" (Mérito)</h4>
+            <p>Teste de QI abolido. Basta <strong>ao menos 1 critério</strong>: medalha de ouro (olimpíada científica ou esportiva), média escolar &ge; 9,8 ou marco equivalente.</p>
+          </div>
+          <div class="flow-step reveal">
+            <span class="step-num">03</span>
+            <h4>Entrevista Diagnóstica</h4>
+            <p>Banca prática com 4 orientadores de áreas distintas e rubrica fechada para mapear afinidade real e impedir decoreba ou favoritismo.</p>
+          </div>
+          <div class="flow-step reveal">
+            <span class="step-num">04</span>
+            <h4>Protocolo de Alta Performance</h4>
+            <p>Pontualidade estrita como regra de permanência, entregas semestrais e tolerância zero a álcool e drogas nas dependências e atividades.</p>
+          </div>
+        </div>
+
+        <!-- Convite Especial + Certificação -->
+        <div class="cards-grid cols-2 mt-lg">
+          <article class="card highlight-card reveal">
+            <span class="pill">Válvula Anti-Burocracia</span>
+            <h3>Cláusula do Convite Especial</h3>
+            <p>
+              Qualquer unidade (Municipal, Estadual ou Federal) pode convidar talentos fora da curva que não preencham os critérios formais — como autodidatas ou mestres culturais — mediante três travas:
+            </p>
+            <ul class="clean-list">
+              <li><strong>Debate formal prévio</strong> defendendo o mérito público do indicado;</li>
+              <li><strong>Quórum mínimo de 3/4</strong> dos membros presentes (ou totalidade);</li>
+              <li><strong>Aprovação por maioria absoluta</strong> dos votos, sujeitando o convidado às mesmas regras de conduta após o ingresso.</li>
+            </ul>
+          </article>
+
+          <article class="card highlight-card reveal">
+            <span class="pill">Sinalização de Mercado</span>
+            <h3>Certificado CI (3 Anos Sem Garantia)</h3>
+            <p>
+              Emitido apenas após <strong>3 anos mínimos ininterruptos</strong> e aprovação em banca final rigorosa (precedida por avaliações semestrais/anuais), com código verificável online e status de conduta:
+            </p>
+            <div class="cert-levels">
+              <div><strong>Iniciante:</strong> Domínio sólido de método, disciplina e área no nível Municipal.</div>
+              <div><strong>Médio:</strong> Produção original, condução de debates complexos ou monitoria.</div>
+              <div><strong>Superior:</strong> Excelência reconhecida pelos pares nos níveis Estadual ou Federal.</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Finanças, Concessões e Benefícios -->
+    <section class="section" id="financas">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">05 • Finanças, Blindagem e Benefícios</span>
+          <h2>Sustentabilidade financeira e estratégia de baixo atrito</h2>
+          <p>
+            Compare as escalas financeiras discutidas no projeto e entenda como o CI separa seu núcleo inegociável da embalagem administrativa para crescer sem bloqueios.
+          </p>
+        </div>
+
+        <!-- Seletor Interativo de Escala -->
+        <div class="finance-tabs reveal">
+          <div class="tab-buttons" role="tablist" aria-label="Escala Financeira do CI">
+            <button class="tab-btn active" data-tab="piloto" role="tab" aria-selected="true">Unidade Piloto (Ano 1)</button>
+            <button class="tab-btn" data-tab="padrao" role="tab" aria-selected="false">Unidade Padrão (100 membros)</button>
+            <button class="tab-btn" data-tab="nacional" role="tab" aria-selected="false">Rede Nacional (500 Polos)</button>
+          </div>
+
+          <div class="tab-panel active" id="tab-piloto">
+            <div class="stats-row">
+              <div class="stat-box">
+                <span>Custo Mensal Enxuto</span>
+                <strong>R$ 40k – 55k</strong>
+                <small>Referência de pitch: R$ 50.000/mês</small>
+              </div>
+              <div class="stat-box">
+                <span>Capital Semente (12 meses)</span>
+                <strong>R$ 600 mil</strong>
+                <small>Faixa estimada de R$ 500 mil a R$ 650 mil</small>
+              </div>
+              <div class="stat-box">
+                <span>Turma Inicial &amp; Sede</span>
+                <strong>30 – 50 membros</strong>
+                <small>Imóvel alugado ou cedido de 250–350 m²</small>
+              </div>
+            </div>
+            <p class="tab-desc">
+              Opera no Ano 1 como Associação Privada com 1 gestor, 1 apoio administrativo e 4 orientadores-chefes (regime parcial/horista), usando convênios com clubes, SESC e universidades para zerar custos de infraestrutura esportiva própria.
+            </p>
+          </div>
+
+          <div class="tab-panel" id="tab-padrao">
+            <div class="stats-row">
+              <div class="stat-box">
+                <span>Orçamento Operacional</span>
+                <strong>R$ 120 mil/mês</strong>
+                <small>R$ 1,44 mi/ano (~R$ 105 mil se imóvel cedido)</small>
+              </div>
+              <div class="stat-box">
+                <span>Custo por Membro</span>
+                <strong>R$ 1.200/mês</strong>
+                <small>Menos da metade de 1 aluno em federal (R$ 2,5k–3,5k)</small>
+              </div>
+              <div class="stat-box">
+                <span>Fundo Patrimonial (Lei 13.800)</span>
+                <strong>R$ 28,8 mi</strong>
+                <small>A 5% real/ano (R$ 36 mi a 4%; R$ 24,8 mi c/ taxas)</small>
+              </div>
+            </div>
+            <p class="tab-desc">
+              Composição mensal de R$ 120 mil: Equipe Fixa (R$ 70 mil), Mentores Convidados (R$ 10 mil), Espaço 400–500 m² e Contas (R$ 21 mil), Acervo e Esporte (R$ 12 mil) e Auditoria/TI em tempo real (R$ 7 mil). Contribuição progressiva dos membros pode gerar ~R$ 16,5 mil/mês (~14%) sem dar poder de voto extra.
+            </p>
+          </div>
+
+          <div class="tab-panel" id="tab-nacional">
+            <div class="stats-row">
+              <div class="stat-box">
+                <span>OPEX Anual (500 unidades)</span>
+                <strong>R$ 720 mi/ano</strong>
+                <small>&lt;0,4% do MEC; ~15% de um Fundo Eleitoral</small>
+              </div>
+              <div class="stat-box">
+                <span>Fundo Patrimonial Global</span>
+                <strong>R$ 14,4 bi</strong>
+                <small>Formado ao longo de 12 anos (5% real/ano)</small>
+              </div>
+              <div class="stat-box">
+                <span>População Coberta</span>
+                <strong>&gt; 85% do Brasil</strong>
+                <small>58% direto nas 500 cidades + raio de 1h</small>
+              </div>
+            </div>
+            <p class="tab-desc">
+              Financiamento combinado: Fundo Patrimonial (Lei nº 13.800/2019), Contribuição Associativa Progressiva (isenta para jovens/baixa renda), Leis de Incentivo (Esporte, Rouanet e Lei do Bem) e Contratos de Gestão como OS, com contabilidade pública em tempo real, auditoria externa e fiscalização do TCU (sujeitando desvios a peculato e improbidade).
+            </p>
+          </div>
+        </div>
+
+        <!-- Concessões Administrativas + Objeções -->
+        <div class="split-layout mt-lg">
+          <div class="panel reveal">
+            <h3>5 Concessões Administrativas (Sem Perder a Essência)</h3>
+            <ul class="concession-list">
+              <li>
+                <strong>Contra o rótulo de "elitismo":</strong>
+                <span>1 palestra/debate aberto mensal à cidade + bolsas de transporte e alimentação, mantendo o filtro de mérito intacto.</span>
+              </li>
+              <li>
+                <strong>Contra atrito jurídico de privacidade:</strong>
+                <span>Troca vigilância da vida privada pelo Protocolo de Alta Performance nas dependências/atividades + pontualidade estrita.</span>
+              </li>
+              <li>
+                <strong>Contra desconfiança política:</strong>
+                <span>Assento minoritário de observação (MP/TCU ou 1–2 vagas em 9), sem maioria para nomear diretores.</span>
+              </li>
+              <li>
+                <strong>Contra silos ministeriais:</strong>
+                <span>Fatiamento da captação (Esporte, Rouanet, Lei do Bem) mantendo tudo unificado dentro da sede.</span>
+              </li>
+              <li>
+                <strong>Contra resistência universitária:</strong>
+                <span>Convênios para contar participação como horas de extensão (10% obrigatórios dos cursos), sem emitir diploma concorrente.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="panel reveal">
+            <h3>Respostas às 5 Objeções de Investidores e Reitores</h3>
+            <div class="accordion" id="objectionsAccordion">
+              <div class="acc-item">
+                <button class="acc-trigger" aria-expanded="false">1. "Qual meu retorno em aportar R$ 600 mil sem histórico?"</button>
+                <div class="acc-body">
+                  <p>Eficiência e acesso antecipado a talentos: formar um membro custa ~R$ 1.200/mês com transparência em tempo real, benefício fiscal via leis de incentivo e contato direto com os perfis mais disciplinados da capital.</p>
+                </div>
+              </div>
+              <div class="acc-item">
+                <button class="acc-trigger" aria-expanded="false">2. "No mês 13 o projeto fecha sem R$ 28 mi no Fundo?"</button>
+                <div class="acc-body">
+                  <p>Não. O Ano 1 entrega histórico auditado de retenção e produção para ativar no Ano 2 o tripé de transição: qualificação como OS (Contrato de Gestão) + leis de incentivo + contribuição progressiva enquanto o Fundo cresce.</p>
+                </div>
+              </div>
+              <div class="acc-item">
+                <button class="acc-trigger" aria-expanded="false">3. "Por que a universidade validaria extensão fora do MEC?"</button>
+                <div class="acc-body">
+                  <p>O CI não compete por diplomas. Ele devolve alunos mais maduros para pesquisa/pós e entrega à reitoria um campo auditado para cumprir os 10% obrigatórios de extensão universitária sem custo extra.</p>
+                </div>
+              </div>
+              <div class="acc-item">
+                <button class="acc-trigger" aria-expanded="false">4. "Sem QI ou prova única, como evitar 'panelinha' na entrevista?"</button>
+                <div class="acc-body">
+                  <p>Banca diagnóstica prática com rubrica fechada e 4 orientadores de áreas distintas diluindo vieses, somada à segunda trava automática: pontualidade rigorosa e entregas semestrais por 3 anos.</p>
+                </div>
+              </div>
+              <div class="acc-item">
+                <button class="acc-trigger" aria-expanded="false">5. "Por que alguém dedicaria 3 anos a um certificado ainda desconhecido?"</button>
+                <div class="acc-body">
+                  <p>A primeira turma entra pelo ambiente raro (acervo, mentores, esporte e pares de alto nível). O prestígio do selo nasce como consequência do desempenho dos egressos, como nos primórdios do ITA e da Studienstiftung.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Roadmap: Piloto e Expansão -->
+    <section class="section section-alt" id="roadmap">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">06 • Próximos Passos e Roadmap</span>
+          <h2>Do piloto na capital em 18 meses às 500 unidades</h2>
+          <p>
+            A estratégia evita depender de reforma constitucional: começa com uma unidade piloto juridicamente autônoma e escala em três ondas ao longo de 12 anos.
+          </p>
+        </div>
+
+        <div class="split-layout">
+          <div class="panel reveal">
+            <h3>Implantação da 1ª Unidade Piloto (Meses 1 a 18)</h3>
+            <ol class="timeline">
+              <li>
+                <span class="time-tag">Meses 1–2</span>
+                <div>
+                  <strong>Associação Privada &amp; Conselho Curador</strong>
+                  <p>Reunir núcleo fundador (5–7 membros técnicos), registrar estatuto blindado no RCPJ e emitir CNPJ.</p>
+                </div>
+              </li>
+              <li>
+                <span class="time-tag">Meses 2–3</span>
+                <div>
+                  <strong>Portal da Transparência &amp; Capital Semente</strong>
+                  <p>Contabilidade do 3º setor, captação de R$ 500–650 mil (R$ 600 mil meta) e estruturação do Fundo (Lei 13.800/2019).</p>
+                </div>
+              </li>
+              <li>
+                <span class="time-tag">Meses 3–4</span>
+                <div>
+                  <strong>Sede Enxuta &amp; Convênios Esportivos</strong>
+                  <p>Espaço de 250–350 m² próximo a universidade federal/transporte + parcerias com clubes, SESC e ginásios.</p>
+                </div>
+              </li>
+              <li>
+                <span class="time-tag">Meses 4–5</span>
+                <div>
+                  <strong>Recrutamento dos Orientadores &amp; Acervo</strong>
+                  <p>1 Gestor + 1 Apoio + 4 Orientadores-Chefes (mestrandos, doutorandos, aposentados e treinadores) + acervo inicial.</p>
+                </div>
+              </li>
+              <li>
+                <span class="time-tag">Meses 5–6</span>
+                <div>
+                  <strong>Edital &amp; 1ª Turma (30 a 50 membros)</strong>
+                  <p>Divulgação em escolas, universidades e redes olímpicas (OBMEP, OBF, OBI); Entrevista Diagnóstica e Termo de Conduta.</p>
+                </div>
+              </li>
+              <li>
+                <span class="time-tag">Meses 7–18</span>
+                <div>
+                  <strong>Operação Auditada &amp; Qualificação como OS</strong>
+                  <p>Publicação de relatório anual de retenção e balanço auditado para obter qualificação como OS e expandir para 100 membros.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="panel reveal">
+            <h3>Expansão Nacional em 3 Fases (12 Anos)</h3>
+            <div class="phases-stack">
+              <div class="phase-card">
+                <div class="phase-top">
+                  <span class="phase-badge">Fase 1 • Anos 1–3</span>
+                  <strong>27 Unidades</strong>
+                </div>
+                <p><strong>Capitais Brasileiras:</strong> validar a Entrevista Diagnóstica, calibrar regras, formar os primeiros orientadores e estruturar o Fundo Patrimonial.</p>
+              </div>
+
+              <div class="phase-card">
+                <div class="phase-top">
+                  <span class="phase-badge">Fase 2 • Anos 4–7</span>
+                  <strong>200 Unidades (+173)</strong>
+                </div>
+                <p><strong>Cidades &gt; 150 mil habitantes:</strong> expandir para grandes polos regionais do interior usando ex-membros e experiência da Fase 1.</p>
+              </div>
+
+              <div class="phase-card">
+                <div class="phase-top">
+                  <span class="phase-badge">Fase 3 • Anos 8–12</span>
+                  <strong>500 Unidades (+300)</strong>
+                </div>
+                <p><strong>Cidades de 65 mil a 150 mil hab.:</strong> fechar a malha nacional, alcançando 58% da população diretamente e &gt;85% num raio de 1h.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Decisões em Aberto -->
+    <section class="section" id="decisoes">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">07 • Decisões em Aberto &amp; Próximas Entregas</span>
+          <h2>O que ainda precisa ser definido para a execução</h2>
+          <p>
+            Pontos explicitamente deixados em aberto ao longo da conversa ou sugeridos como próximos documentos operacionais.
+          </p>
+        </div>
+
+        <div class="cards-grid cols-2">
+          <div class="card reveal">
+            <h3>Parâmetros de Regimento em Aberto</h3>
+            <ul class="clean-list">
+              <li><strong>Prazo máximo de permanência:</strong> Definido como necessário para renovação geracional, mas com duração exata (após o ciclo mínimo de 3 anos) a ser fixada posteriormente no regimento interno.</li>
+              <li><strong>Faixas da contribuição progressiva:</strong> Definição exata das alíquotas sobre a renda acima da faixa de isenção.</li>
+              <li><strong>Escolha da capital-piloto:</strong> Seleção da primeira capital e mapeamento dos 5 a 7 fundadores do Conselho Curador inicial.</li>
+            </ul>
+          </div>
+
+          <div class="card reveal">
+            <h3>Próximos Artefatos Sugeridos no Chat</h3>
+            <ul class="clean-list">
+              <li><strong>Rubrica objetiva da Entrevista Diagnóstica:</strong> Critérios práticos e padronizados para a banca dos 4 orientadores avaliar afinidade e vocação sem viés subjetivo.</li>
+              <li><strong>Roteiro falado de 5 minutos (Pitch):</strong> Adaptação direta do pitch de 1 página para apresentações presenciais a investidores privados e reitores.</li>
+              <li><strong>Captação do capital semente:</strong> Plano de abordagem para levantar os R$ 500 mil a R$ 650 mil do Ano 1 sem depender de verba estatal.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Comitê da Inteligência (CI)</strong>
+        <p>Síntese integral baseada na discussão de 25 turnos sobre concepção, estatuto-base, viabilidade jurídica, orçamento, concessões e plano piloto.</p>
+      </div>
+      <a href="#top" class="btn btn-ghost">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
